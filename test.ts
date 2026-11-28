@@ -20,5 +20,7 @@ class SingletonClass {
     }
 }
 
-const singletonpattern = SingletonClass.getInstance("singleID");
-console.log(singletonpattern.id);
+const firstInstance = SingletonClass.getInstance("singleID");
+const secondInstance = SingletonClass.getInstance("anotherID");
+
+console.log("동일한 인스턴스인가:", firstInstance === secondInstance);
